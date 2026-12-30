@@ -1,0 +1,691 @@
+{
+    "vegetables": [
+        "Beans",
+        "Big Onion (Imp)",
+        "Brinjal",
+        "Cabbage",
+        "Carrot",
+        "Green Chilli",
+        "Lime",
+        "Potato (Imp)",
+        "Potato (Local)",
+        "Pumpkin",
+        "Red Onion (Imp)",
+        "Red Onion (Local)",
+        "Snake gourd",
+        "Tomato"
+    ],
+    "markets": [
+        "Dambulla",
+        "Pettah"
+    ],
+    "price_types": [
+        "Retail",
+        "Wholesale"
+    ],
+    "forecast_horizons": [
+        7,
+        14,
+        30
+    ],
+    "history_window": 30,
+    "available_groups": [
+        {
+            "item": "Beans",
+            "market": "Dambulla",
+            "type": "Retail"
+        },
+        {
+            "item": "Beans",
+            "market": "Dambulla",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Beans",
+            "market": "Pettah",
+            "type": "Retail"
+        },
+        {
+            "item": "Beans",
+            "market": "Pettah",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Big Onion (Imp)",
+            "market": "Dambulla",
+            "type": "Retail"
+        },
+        {
+            "item": "Big Onion (Imp)",
+            "market": "Dambulla",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Big Onion (Imp)",
+            "market": "Pettah",
+            "type": "Retail"
+        },
+        {
+            "item": "Big Onion (Imp)",
+            "market": "Pettah",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Brinjal",
+            "market": "Dambulla",
+            "type": "Retail"
+        },
+        {
+            "item": "Brinjal",
+            "market": "Dambulla",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Brinjal",
+            "market": "Pettah",
+            "type": "Retail"
+        },
+        {
+            "item": "Brinjal",
+            "market": "Pettah",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Cabbage",
+            "market": "Dambulla",
+            "type": "Retail"
+        },
+        {
+            "item": "Cabbage",
+            "market": "Dambulla",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Cabbage",
+            "market": "Pettah",
+            "type": "Retail"
+        },
+        {
+            "item": "Cabbage",
+            "market": "Pettah",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Carrot",
+            "market": "Dambulla",
+            "type": "Retail"
+        },
+        {
+            "item": "Carrot",
+            "market": "Dambulla",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Carrot",
+            "market": "Pettah",
+            "type": "Retail"
+        },
+        {
+            "item": "Carrot",
+            "market": "Pettah",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Green Chilli",
+            "market": "Dambulla",
+            "type": "Retail"
+        },
+        {
+            "item": "Green Chilli",
+            "market": "Dambulla",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Green Chilli",
+            "market": "Pettah",
+            "type": "Retail"
+        },
+        {
+            "item": "Green Chilli",
+            "market": "Pettah",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Lime",
+            "market": "Dambulla",
+            "type": "Retail"
+        },
+        {
+            "item": "Lime",
+            "market": "Dambulla",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Lime",
+            "market": "Pettah",
+            "type": "Retail"
+        },
+        {
+            "item": "Lime",
+            "market": "Pettah",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Potato (Imp)",
+            "market": "Dambulla",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Potato (Imp)",
+            "market": "Pettah",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Potato (Local)",
+            "market": "Dambulla",
+            "type": "Retail"
+        },
+        {
+            "item": "Potato (Local)",
+            "market": "Dambulla",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Potato (Local)",
+            "market": "Pettah",
+            "type": "Retail"
+        },
+        {
+            "item": "Potato (Local)",
+            "market": "Pettah",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Pumpkin",
+            "market": "Dambulla",
+            "type": "Retail"
+        },
+        {
+            "item": "Pumpkin",
+            "market": "Dambulla",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Pumpkin",
+            "market": "Pettah",
+            "type": "Retail"
+        },
+        {
+            "item": "Pumpkin",
+            "market": "Pettah",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Red Onion (Imp)",
+            "market": "Pettah",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Red Onion (Local)",
+            "market": "Dambulla",
+            "type": "Retail"
+        },
+        {
+            "item": "Red Onion (Local)",
+            "market": "Dambulla",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Red Onion (Local)",
+            "market": "Pettah",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Snake gourd",
+            "market": "Dambulla",
+            "type": "Retail"
+        },
+        {
+            "item": "Snake gourd",
+            "market": "Dambulla",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Snake gourd",
+            "market": "Pettah",
+            "type": "Retail"
+        },
+        {
+            "item": "Snake gourd",
+            "market": "Pettah",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Tomato",
+            "market": "Dambulla",
+            "type": "Retail"
+        },
+        {
+            "item": "Tomato",
+            "market": "Dambulla",
+            "type": "Wholesale"
+        },
+        {
+            "item": "Tomato",
+            "market": "Pettah",
+            "type": "Retail"
+        },
+        {
+            "item": "Tomato",
+            "market": "Pettah",
+            "type": "Wholesale"
+        }
+    ],
+    "latest_group_prices": [
+        {
+            "item": "Beans",
+            "market": "Dambulla",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 320.0,
+            "history_available": true
+        },
+        {
+            "item": "Beans",
+            "market": "Dambulla",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 290.0,
+            "history_available": true
+        },
+        {
+            "item": "Beans",
+            "market": "Pettah",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 400.0,
+            "history_available": true
+        },
+        {
+            "item": "Beans",
+            "market": "Pettah",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 350.0,
+            "history_available": true
+        },
+        {
+            "item": "Big Onion (Imp)",
+            "market": "Dambulla",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 155.0,
+            "history_available": true
+        },
+        {
+            "item": "Big Onion (Imp)",
+            "market": "Dambulla",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 135.0,
+            "history_available": true
+        },
+        {
+            "item": "Big Onion (Imp)",
+            "market": "Pettah",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 160.0,
+            "history_available": true
+        },
+        {
+            "item": "Big Onion (Imp)",
+            "market": "Pettah",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 137.0,
+            "history_available": true
+        },
+        {
+            "item": "Brinjal",
+            "market": "Dambulla",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 260.0,
+            "history_available": true
+        },
+        {
+            "item": "Brinjal",
+            "market": "Dambulla",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 230.0,
+            "history_available": true
+        },
+        {
+            "item": "Brinjal",
+            "market": "Pettah",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 350.0,
+            "history_available": true
+        },
+        {
+            "item": "Brinjal",
+            "market": "Pettah",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 300.0,
+            "history_available": true
+        },
+        {
+            "item": "Cabbage",
+            "market": "Dambulla",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 205.0,
+            "history_available": true
+        },
+        {
+            "item": "Cabbage",
+            "market": "Dambulla",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 175.0,
+            "history_available": true
+        },
+        {
+            "item": "Cabbage",
+            "market": "Pettah",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 200.0,
+            "history_available": true
+        },
+        {
+            "item": "Cabbage",
+            "market": "Pettah",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 150.0,
+            "history_available": true
+        },
+        {
+            "item": "Carrot",
+            "market": "Dambulla",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 255.0,
+            "history_available": true
+        },
+        {
+            "item": "Carrot",
+            "market": "Dambulla",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 225.0,
+            "history_available": true
+        },
+        {
+            "item": "Carrot",
+            "market": "Pettah",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 350.0,
+            "history_available": true
+        },
+        {
+            "item": "Carrot",
+            "market": "Pettah",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 300.0,
+            "history_available": true
+        },
+        {
+            "item": "Green Chilli",
+            "market": "Dambulla",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 320.0,
+            "history_available": true
+        },
+        {
+            "item": "Green Chilli",
+            "market": "Dambulla",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 290.0,
+            "history_available": true
+        },
+        {
+            "item": "Green Chilli",
+            "market": "Pettah",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 300.0,
+            "history_available": true
+        },
+        {
+            "item": "Green Chilli",
+            "market": "Pettah",
+            "type": "Wholesale",
+            "latest_date": "2026-03-09",
+            "latest_price": 200.0,
+            "history_available": true
+        },
+        {
+            "item": "Lime",
+            "market": "Dambulla",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 120.0,
+            "history_available": true
+        },
+        {
+            "item": "Lime",
+            "market": "Dambulla",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 90.0,
+            "history_available": true
+        },
+        {
+            "item": "Lime",
+            "market": "Pettah",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 130.0,
+            "history_available": true
+        },
+        {
+            "item": "Lime",
+            "market": "Pettah",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 80.0,
+            "history_available": true
+        },
+        {
+            "item": "Potato (Imp)",
+            "market": "Dambulla",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 155.0,
+            "history_available": true
+        },
+        {
+            "item": "Potato (Imp)",
+            "market": "Pettah",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 179.0,
+            "history_available": true
+        },
+        {
+            "item": "Potato (Local)",
+            "market": "Dambulla",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 235.0,
+            "history_available": true
+        },
+        {
+            "item": "Potato (Local)",
+            "market": "Dambulla",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 215.0,
+            "history_available": true
+        },
+        {
+            "item": "Potato (Local)",
+            "market": "Pettah",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 370.0,
+            "history_available": true
+        },
+        {
+            "item": "Potato (Local)",
+            "market": "Pettah",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 323.0,
+            "history_available": true
+        },
+        {
+            "item": "Pumpkin",
+            "market": "Dambulla",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 160.0,
+            "history_available": true
+        },
+        {
+            "item": "Pumpkin",
+            "market": "Dambulla",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 130.0,
+            "history_available": true
+        },
+        {
+            "item": "Pumpkin",
+            "market": "Pettah",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 200.0,
+            "history_available": true
+        },
+        {
+            "item": "Pumpkin",
+            "market": "Pettah",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 140.0,
+            "history_available": true
+        },
+        {
+            "item": "Red Onion (Imp)",
+            "market": "Pettah",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 220.0,
+            "history_available": true
+        },
+        {
+            "item": "Red Onion (Local)",
+            "market": "Dambulla",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 195.0,
+            "history_available": true
+        },
+        {
+            "item": "Red Onion (Local)",
+            "market": "Dambulla",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 175.0,
+            "history_available": true
+        },
+        {
+            "item": "Red Onion (Local)",
+            "market": "Pettah",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 175.0,
+            "history_available": false
+        },
+        {
+            "item": "Snake gourd",
+            "market": "Dambulla",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 125.0,
+            "history_available": true
+        },
+        {
+            "item": "Snake gourd",
+            "market": "Dambulla",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 95.0,
+            "history_available": true
+        },
+        {
+            "item": "Snake gourd",
+            "market": "Pettah",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 200.0,
+            "history_available": true
+        },
+        {
+            "item": "Snake gourd",
+            "market": "Pettah",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 150.0,
+            "history_available": true
+        },
+        {
+            "item": "Tomato",
+            "market": "Dambulla",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 140.0,
+            "history_available": true
+        },
+        {
+            "item": "Tomato",
+            "market": "Dambulla",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 110.0,
+            "history_available": true
+        },
+        {
+            "item": "Tomato",
+            "market": "Pettah",
+            "type": "Retail",
+            "latest_date": "2026-03-10",
+            "latest_price": 170.0,
+            "history_available": true
+        },
+        {
+            "item": "Tomato",
+            "market": "Pettah",
+            "type": "Wholesale",
+            "latest_date": "2026-03-10",
+            "latest_price": 120.0,
+            "history_available": true
+        }
+    ],
+    "dataset_start_date": "2016-08-01",
+    "dataset_end_date": "2026-03-10",
+    "currency": "LKR",
+    "price_unit": "LKR/kg",
+    "live_data": false
+}

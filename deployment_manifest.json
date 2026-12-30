@@ -1,0 +1,42 @@
+{
+    "Final Trained Model": {
+        "relative_path": "model/agropulse_final_model.pkl",
+        "size_bytes": 97452,
+        "sha256": "93db4ff678e4c3201dad1548a255d4df476c6907b9f997e1ba4521ca67d479e8"
+    },
+    "Backend Historical Data": {
+        "relative_path": "data/agropulse_backend_history.csv",
+        "size_bytes": 8037058,
+        "sha256": "c1b9c06c4c99580851d4e7bc1db593eacd69ff25835ad87fbfc9bb5ea879236c"
+    },
+    "Application Options": {
+        "relative_path": "data/agropulse_options.json",
+        "size_bytes": 18317,
+        "sha256": "fb0a79099c9911aa8885bef3c053c12454384bc78983c09073f469cde291216d"
+    },
+    "Model Metadata": {
+        "relative_path": "model/agropulse_model_metadata.json",
+        "size_bytes": 2780,
+        "sha256": "56fb76fe9140a53ca343203a1b8d46a498d64e89b78790c1e837debe81f472c6"
+    },
+    "Latest Group Prices": {
+        "relative_path": "data/agropulse_latest_group_prices.csv",
+        "size_bytes": 2505,
+        "sha256": "c862f25beaf24363c891c162a309ac7093812f38b61bb30de821ba259ce6be13"
+    },
+    "Category Mappings": {
+        "relative_path": "data/category_mappings.json",
+        "size_bytes": 505,
+        "sha256": "25f700f57d33568cb9b655028b6b147e482973be8f5591e7d9cb807b171890e6"
+    },
+    "Feature Configuration": {
+        "relative_path": "data/features.json",
+        "size_bytes": 451,
+        "sha256": "f76d260bf0ca1feb5a018aad70b8bfd7f514823ed0760497bf54efc5794d990f"
+    },
+    "Model Limitations": {
+        "relative_path": "model/agropulse_model_limitations.json",
+        "size_bytes": 694,
+        "sha256": "6b059735263b1e35b9f680fbc049302b6038c004dda0b74c2b32f27562a93e76"
+    }
+}

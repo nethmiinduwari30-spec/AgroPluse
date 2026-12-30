@@ -1,0 +1,86 @@
+{
+    "project_name": "AgroPulse",
+    "project_title": "Sri Lankan Vegetable Price Forecasting and Purchasing Planning System",
+    "model_name": "Hybrid Tuned LightGBM",
+    "algorithm": "LGBMRegressor",
+    "model_version": "1.0.0",
+    "dataset_source": "Central Bank of Sri Lanka daily price reports via vegetablesSriLanka R package",
+    "ml_weight": 0.6,
+    "baseline_weight": 0.4,
+    "baseline_method": "last_price",
+    "input_features": 24,
+    "history_window": 30,
+    "forecast_horizons": [
+        7,
+        14,
+        30
+    ],
+    "training_records": 78062,
+    "validation_records": 5274,
+    "testing_records": 8096,
+    "testing_forecast_cases": 1585,
+    "training_end": "2024-12-31",
+    "validation_end": "2025-06-30",
+    "testing_start": "2025-07-01",
+    "testing_end": "2026-03-10",
+    "average_test_rmse": 108.57241123741606,
+    "average_test_mae": 56.14336178859051,
+    "average_test_mape": 19.98299119079282,
+    "average_test_r2": 0.7897864699258713,
+    "test_metrics": [
+        {
+            "Model": "Hybrid Tuned LightGBM",
+            "Horizon": 7,
+            "Evaluated Prices": 7130,
+            "MAE": 42.492425009561245,
+            "MSE": 6928.396038165175,
+            "RMSE": 83.2369872001935,
+            "R2": 0.8820077424415569,
+            "MAPE": 14.754559923414295
+        },
+        {
+            "Model": "Hybrid Tuned LightGBM",
+            "Horizon": 14,
+            "Evaluated Prices": 14253,
+            "MAE": 53.39722172031547,
+            "MSE": 10439.28277571408,
+            "RMSE": 102.17280839692174,
+            "R2": 0.8222635507077505,
+            "MAPE": 18.862521225658558
+        },
+        {
+            "Model": "Hybrid Tuned LightGBM",
+            "Horizon": 30,
+            "Evaluated Prices": 31463,
+            "MAE": 72.54043863589482,
+            "MSE": 19686.177190431852,
+            "RMSE": 140.30743811513292,
+            "R2": 0.6650881166283065,
+            "MAPE": 26.331892423305607
+        }
+    ],
+    "forecast_reliability": {
+        "7": {
+            "mae": 51.0542351784837,
+            "median_absolute_error": 26.468993039654038,
+            "p90_absolute_error": 129.57283575331337,
+            "observations": 4479
+        },
+        "14": {
+            "mae": 63.315962157137676,
+            "median_absolute_error": 32.90077993846444,
+            "p90_absolute_error": 166.06642489993362,
+            "observations": 8909
+        },
+        "30": {
+            "mae": 84.15111251889016,
+            "median_absolute_error": 43.27434743877426,
+            "p90_absolute_error": 231.30680893200207,
+            "observations": 19606
+        }
+    },
+    "currency": "LKR",
+    "price_unit": "LKR/kg",
+    "live_data": false,
+    "saved_at": "2026-12-29T17:21:36.753816+00:00"
+}

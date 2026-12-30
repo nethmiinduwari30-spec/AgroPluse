@@ -1,0 +1,41 @@
+# Frontend dependencies
+node_modules/
+dist/
+.vite/
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+ngrok.yml
+ngrok.yaml
+
+# Backup files
+src_backup_before_update/
+*.zip
+*.rar
+*.bak
+
+# Video files
+*.mp4
+*.mpeg
+*.mov
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Dataset files pending redistribution permission
+*.csv

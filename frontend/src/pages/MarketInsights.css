@@ -1,0 +1,87 @@
+
+.mi-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.mi-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 23px;
+  border-radius: 12px;
+  background: #f3f6ef;
+  min-width: 0;
+}
+
+.mi-stat svg {
+  color: #52796f;
+}
+
+.mi-stat span {
+  color: #748078;
+  font-size: 14px;
+}
+
+.mi-stat h3 {
+  margin: 0;
+  color: #1b4332;
+  font-size: 24px;
+  overflow-wrap: anywhere;
+}
+
+.mi-stat small {
+  color: #748078;
+  font-size: 13px;
+}
+
+.mi-insight-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.mi-insight {
+  background: #f5f7f2;
+  border: 1px solid #dce5d7;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.mi-insight svg {
+  color: #52796f;
+}
+
+.mi-insight h3 {
+  margin: 15px 0;
+  color: #1b4332;
+  font-size: 18px;
+}
+
+.mi-insight p {
+  color: #52796f;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.mi-insight small {
+  display: block;
+  margin-top: 18px;
+  color: #1b4332;
+  font-weight: 600;
+}
+
+@media (max-width: 1100px) {
+  .mi-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .mi-stat-grid,
+  .mi-insight-grid {
+    grid-template-columns: 1fr;
+  }
+}

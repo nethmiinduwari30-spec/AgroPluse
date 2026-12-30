@@ -1,0 +1,26 @@
+{
+    "item": {
+        "Beans": 0,
+        "Big Onion (Imp)": 1,
+        "Brinjal": 2,
+        "Cabbage": 3,
+        "Carrot": 4,
+        "Green Chilli": 5,
+        "Lime": 6,
+        "Potato (Imp)": 7,
+        "Potato (Local)": 8,
+        "Pumpkin": 9,
+        "Red Onion (Imp)": 10,
+        "Red Onion (Local)": 11,
+        "Snake gourd": 12,
+        "Tomato": 13
+    },
+    "market": {
+        "Dambulla": 0,
+        "Pettah": 1
+    },
+    "type": {
+        "Retail": 0,
+        "Wholesale": 1
+    }
+}

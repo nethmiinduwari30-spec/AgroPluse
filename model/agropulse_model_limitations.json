@@ -1,0 +1,9 @@
+{
+    "data_availability": "Forecasts are based on archived Sri Lankan vegetable price data.",
+    "live_prices": "The application does not provide live market prices.",
+    "historical_input": "Thirty consecutive daily historical price inputs are required.",
+    "forecast_uncertainty": "Forecast errors may increase for longer forecasting horizons.",
+    "external_factors": "Unexpected weather, supply disruptions, transport costs and policy changes are not directly included as features.",
+    "reliability": "Historical error ranges do not guarantee future prediction accuracy.",
+    "market_coverage": "Forecasting is limited to supported vegetable, market and price type combinations."
+}
